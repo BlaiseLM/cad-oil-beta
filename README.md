@@ -46,3 +46,14 @@ cp .env.example .env
 ```
 
 Open `main.ipynb` in VS Code, select the `venv` kernel and run all cells. To use Jupyter in the browser instead, also run `pip install jupyter`. Your `.env` file is git-ignored, so your key isn't committed.
+
+## Data sources
+
+The files in `data/` are extracts of the series below, cut off at 30 November 2026. Rows with missing values were dropped; the data is otherwise unchanged.
+
+- Board of Governors of the Federal Reserve System (US), Canadian Dollars to U.S. Dollar Spot Exchange Rate [DEXCAUS], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/DEXCAUS
+- U.S. Energy Information Administration, Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma [DCOILWTICO], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/DCOILWTICO
+- Board of Governors of the Federal Reserve System (US), Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis [DGS10], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/DGS10
+- Source: Bank of Canada, Government of Canada 10-year benchmark bond yield [BD.CDN.10YR.DQ.YLD], retrieved from the Bank of Canada Valet API; https://www.bankofcanada.ca/valet/docs
+
+This project is not affiliated with or endorsed by the Federal Reserve, the U.S. Energy Information Administration or the Bank of Canada.
