@@ -1,8 +1,12 @@
 # CAD/USD and WTI crude oil
 
-A Jupyter notebook ([main.ipynb](main.ipynb)) that studies how the CAD/USD exchange rate moves with WTI crude oil prices, using daily data from 2001 onwards.
+A Jupyter notebook ([main.ipynb](main.ipynb)) that studies how the CAD/USD exchange rate moves with WTI crude oil prices, using daily data from January 2001 to November 2026.
 
-The notebook:
+## Abstract
+
+Regressions of CAD/USD on WTI in levels give R² values as high as 0.9, but they are spurious: the series trend together without being cointegrated over the full sample. In daily changes, and controlling for the US–Canada 10-year yield spread, a $10 rise in WTI goes with the Canadian dollar strengthening by about 0.8 Canadian cents per US dollar. The effect is highly significant but explains only about 6% of daily moves in the exchange rate. It happens on the same day, with no lead or lag in either direction, and it gets stronger when the March–May 2020 oil crash is excluded. Its strength varies over time: it was strong through most of 2004–2019, weaker in the 2020s, and close to zero in 2025–2026. The full conclusion, with caveats, is at the end of the notebook.
+
+## What the notebook does
 
 - regresses CAD/USD on WTI, with and without the US–Canada 10-year bond-yield spread as a control, and shows why the regressions in levels are spurious;
 - tests the series for stationarity (ADF) and cointegration (Engle–Granger, Johansen);
